@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background: url("cover2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+.searchbox {
+    width: 65vw;
+    height: 20vh;
+    background-color: rgb(255, 255, 255, 0.6);
+    border-radius: 20px;
+}
+.pannellineone {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 30px;
+}
+.pannellinetwo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.pannellinetwo button{
+    width: 5vw;
+    height: 5vh;
+}
+header {
+    display: flex;
+}
+header div{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+header div ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 30vw;
+}
+header div ul li {
+    list-style: none;
+    color: rgb(178, 178, 178);
+}
+header div ul li:hover {
+    color: white;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.searchinput {
+    width: 25vw;
+    height: 3vh;
+    background-color: rgb(255, 255, 255, 0);
+    border: none;
+}
+.pannellinetwo button {
+    background-color: rgba(239, 248, 255);
+    border: 0px solid rgba(0, 0, 0);
+    border-radius: 50%;
+    height: 4vh;
+    width: 4vh;
+    
+}
+.pannellinetwo button:hover {
+    cursor: pointer;
+    border: 1px solid black;
+}
+li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+nav {
+    background: url("cover2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 134vw;
+    height: 80vh;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+.searchbox {
+    width: 115vw;
+    height: 20vh;
+    background-color: rgb(255, 255, 255, 0.6);
+    border-radius: 20px;
+}
+.pannellineone {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 30px;
+}
+.pannellinetwo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.pannellinetwo button{
+    width: 5vw;
+    height: 5vh;
+}
+header {
+    display: flex;
+}
+header div{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+header div ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 70vw;
+}
+header div ul li {
+    list-style: none;
+    color: rgb(178, 178, 178);
+}
+header div ul li:hover {
+    color: white;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.searchinput {
+    width: 50vw;
+    height: 3vh;
+    background-color: rgb(255, 255, 255);
+    border: none;
+}
+
+
+.pannellinetwo button {
+    background-color: rgb(240, 248, 255, 0);
+    border: 1px solid rgba(0, 0, 0);
+    border-radius: 50%;
+    height: 5vh;
+    width: 5vh;
+}
+
+.pannellinetwo button:hover {
+    cursor: pointer;
+    background-color: rgb(221, 221, 221, 0.3);
+}
+li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+}
+    
